@@ -1,0 +1,10 @@
+# Виртуальные окружения и кэш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Временные буферы DuckDB и тестовые директории
+data/duckdb_tmp/
+tmp_*/
