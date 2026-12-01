@@ -1,0 +1,3852 @@
+[
+  {
+    "client_id": "UGSQeCWdHdWaioK7zuXhL4DGDc2VT6eSx5hjl08sNAo=",
+    "churn_probability": 0.9599,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "last_discount_amount",
+      "cancel_request_flag",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "UP0QExb7dvCPY0Ii8MMko8n5IgscRFEvX38gdMS8HMo=",
+    "churn_probability": 0.9401,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "last_discount_amount",
+      "cancel_request_flag",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "i7KLWzx+Nq8pMW4t516LNgFxNsn7k/JrJ+f1dh65LeM=",
+    "churn_probability": 0.9262,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "last_discount_amount",
+      "billing_tx_count",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "vrHn9Y2fXXYxBRX0sI61Ugr3gHALmxQDFKDUgHv3INg=",
+    "churn_probability": 0.9122,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "last_discount_amount",
+      "usage_volatility",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "QWb2+tFSju+skVgQ5SvRFwiU7LQy765Qv3GjLv7eF8I=",
+    "churn_probability": 0.8923,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "last_discount_amount",
+      "billing_tx_count",
+      "usage_volatility"
+    ]
+  },
+  {
+    "client_id": "MTDU0Y2d6iX56CMZ+4JFcE8GiKA02arK0h93RcMZD9k=",
+    "churn_probability": 0.8895,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "last_discount_amount",
+      "usage_units_total",
+      "usage_volatility"
+    ]
+  },
+  {
+    "client_id": "dK93FTBCPk+iUrX5Nz+8soHOFofM/0+6TMnVo/O6cpg=",
+    "churn_probability": 0.884,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "last_discount_amount",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "RNJmpyHFPo+5JetVcuhiHAmWwFwjMljAKsfrJ8gJGOI=",
+    "churn_probability": 0.8835,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "jZrHqAs/fnPrxNnV64UhNG/aTHmt+Bp3H/ojFI0ZmQw=",
+    "churn_probability": 0.877,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "last_discount_amount",
+      "billing_tx_count",
+      "usage_volatility"
+    ]
+  },
+  {
+    "client_id": "H+sws8sjGqaj0ttRl4dYy036kX5YjRn5c9SFKfaghHY=",
+    "churn_probability": 0.8755,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "last_discount_amount",
+      "usage_volatility",
+      "usage_units_total"
+    ]
+  },
+  {
+    "client_id": "PHORAkXN4ruuN7PxvHdfDXtbqecL1op21Mq5Qst382I=",
+    "churn_probability": 0.8755,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "IPBCsaVGkCh11tSIs3YN2w+Cn/suDDO4rx2MHkuh/d0=",
+    "churn_probability": 0.8683,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "bmgqXKG3mPiyG/emKqCa5zGhocS1mpkCiLk+WmXYHOM=",
+    "churn_probability": 0.8592,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "MIL+d0U1YRJfAYywhXPP31zyRPDPNUjORu4qlM/LxYA=",
+    "churn_probability": 0.8577,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "u+5kSWslpH66mS4fGvN/5LuiZ+UN+75LVR6s4LY1ksw=",
+    "churn_probability": 0.8559,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "8x+FH01coSahtaYM9IcEqUThhwDp3cwU6ICxt0NxHHI=",
+    "churn_probability": 0.8552,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "TnT4oljLB+yp1l5MKlPvcPYTZvMgdRbkUtSlrl3a6xE=",
+    "churn_probability": 0.854,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "5sEHFVN8tlOK2DcpsP3J3voGcywQIBiJLzcp9mgwMUw=",
+    "churn_probability": 0.8529,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "T0hs2LkrqdRhmAt2FvG6L6vqocS+Uu2Kpa18JVQca6A=",
+    "churn_probability": 0.8528,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "tmzWR6GxZ1OQ40XwokgylGnkYhBeawKq6tosDMxVVw8=",
+    "churn_probability": 0.8523,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "VBadShbE6IKWhERIDYwp2Y0uvRtfwmq1eKKPW4sY0+o=",
+    "churn_probability": 0.8519,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "cGYtx2qtMul8GsAqEMk0utp+GRAPkEYMXcq2Y0mexhw=",
+    "churn_probability": 0.8513,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "byzSmIuydGvV9jPQzBActx/HEB9sOFblQSZuksdJJtE=",
+    "churn_probability": 0.8513,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "QeD591pvXijINnIF+J/r7dQNWGPGD2xbXN8p/x3P2mU=",
+    "churn_probability": 0.8511,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "GqPdtjTy7CK9jK+sew+ugLGlfR9AnbwNTraDgh7NlS4=",
+    "churn_probability": 0.8499,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "0C8yb3REYJ22wTozZiBeLXh/XWyTP6+5iFdxVZJykwg=",
+    "churn_probability": 0.8498,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "rNbHisEugmaR5LHbEgNyk/UTjDgMpOq4x49kOWTd5U0=",
+    "churn_probability": 0.8492,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "lj5I8ndxVUzmyzM1DXifVYoQ7cIHwKP1eaYclcQp114=",
+    "churn_probability": 0.8483,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "Fg1RJzwE4gOEo6IT4J49iOXubibxTyq4LUkkpRtvyZ4=",
+    "churn_probability": 0.8476,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "P82RFWpjyExBQ3l/Hxoxsb4d1XMefwTJQ9h6CIB1Ef0=",
+    "churn_probability": 0.8475,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "HpTwSuDNk7hoTc912mnYcYX32lKqzKyG/rzLt01+HV0=",
+    "churn_probability": 0.8469,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "last_discount_amount",
+      "active_days",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "G/Ditr3LYlThzUJ7Lngv/9WMF5ZQs+ESxadYS0AxhdQ=",
+    "churn_probability": 0.8465,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "ckjJZObyeqI3s7h47Mtv3LVN/YqVUwlO36Xb117s4VY=",
+    "churn_probability": 0.846,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "oia3IiWVV6Lv7IdOj4PtdAbNYaxRrPxpzU1H0tngDV4=",
+    "churn_probability": 0.8452,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "d81mjiF79d2ohHqzpkwoQdOVSYIfgYPmhiWLa2L+Pu4=",
+    "churn_probability": 0.8445,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "o9fCx+S2hkaWeSwYAXDsrBuS9Rx+b/gnqAHYIMTfBSQ=",
+    "churn_probability": 0.8442,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "days_since_last_payment",
+      "autopay_enabled"
+    ]
+  },
+  {
+    "client_id": "QvHGr2jH/wvi84NAQPNCqLj3qZqiq9f4xEoDSsd2LWE=",
+    "churn_probability": 0.8424,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "+/O3dzwjUUioIhWcn+4bnYL73Kf64x3AYlQsIFvB2uo=",
+    "churn_probability": 0.8406,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "CrVVY2h3Yc3WxH5907iVHOt7TChGq++u+JJwQy+Pgco=",
+    "churn_probability": 0.8389,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "DuA5PhU+ONVhVrom8u1jj+zEjzH1VLve2Vj1LNvbG9I=",
+    "churn_probability": 0.8362,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "0EkT2RfPfucPM8duXhytEFlBbXthGu3Xug+eAuLR3jc=",
+    "churn_probability": 0.8339,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "DFXT0kcbRv57CPZyJxET+v84zDe4/XdVk2ZTrLz2MlU=",
+    "churn_probability": 0.8336,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "4klGP8oG9xUUOxcSGvE+grBD94XtU5svZkVRs/v0E0o=",
+    "churn_probability": 0.8336,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "BoQPq3duEK6Gvko9RCLtvBBqOWKO8RRJY4LScCzdOoY=",
+    "churn_probability": 0.832,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "rUJJhD6UItxowEiF1lbFwCv3vtjCn+F8Uy9b/BsamFQ=",
+    "churn_probability": 0.8306,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "iUgvUfC6h8aBC5yzjYNqOtsHV1yJvUEOVqz5YyC3AcA=",
+    "churn_probability": 0.8301,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "days_since_last_payment",
+      "autopay_enabled"
+    ]
+  },
+  {
+    "client_id": "Av5SoMk2rC7xjkVZqOlLR89aetQZs1tYWOLmmowAPwY=",
+    "churn_probability": 0.83,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "7D0UyziCpA66u4p+xxzABySxF6FLql0/6QTtyLuk5cQ=",
+    "churn_probability": 0.8289,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "+l4MQEgn+V5BcRa+b3CFjNtydOAk94AqOeLcF2j8V30=",
+    "churn_probability": 0.828,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "wvDvUl24Vz0xRkxucf+kHau2JBwg7CteoXFhGLN00Bk=",
+    "churn_probability": 0.8272,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "uOEAatk8M+05mhlA8AGoedRdAgC4LGeSAsI6dAyQrMk=",
+    "churn_probability": 0.8264,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "sQ+eB6HzIAqwoxbfV+0Kqok3A/Qmm8zuZZt30RMe6Zs=",
+    "churn_probability": 0.8241,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "G8FefH0MNOuCUk6AqdLVWiyPCTaN/bZGeXJyShO7+ac=",
+    "churn_probability": 0.8232,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "OU65fZD0c6v2HthWmhxoXc4ZfZWucgKDaElWnKwHN2g=",
+    "churn_probability": 0.8231,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "XmUTeZ4QHM+fHZ9FnWCpC+/5If/gFLs27wvdf6UamZU=",
+    "churn_probability": 0.8212,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "uwQIyWyvVDZ9jBkHSSpiQke02HHLzVSTVUynsha7XpY=",
+    "churn_probability": 0.8199,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "urykH68biE6ni+SfQ2LS0U5QvQrCVK7Rzn/YBRtbXSk=",
+    "churn_probability": 0.8197,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "Dj/Zv8ud0XHIRuXrtCvHkPYTcPVoOQWYmglyy46oQG0=",
+    "churn_probability": 0.8172,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "4fI0OZaeWbuAKe6Xace57Drm0cc74WOGcGLNbkd3YU8=",
+    "churn_probability": 0.8141,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "2D1+t6ieXLe/eQUY9g7SFW+ww4CTB9yBFgSwE/VyBSY=",
+    "churn_probability": 0.8138,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "3xkXCXgjIF7j9ddZXckuDFFwiVWGs3cyKGZqL3fon4w=",
+    "churn_probability": 0.8136,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "ZZc00FM7DknMUuTDvHN9rTl1gvYGKQmMcskq+3lyE0E=",
+    "churn_probability": 0.8121,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "YFYD7xouNhmW0nOD3Dgx0jJ+zy5J92D+zgolwFrL6HE=",
+    "churn_probability": 0.8118,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "MrcyMCjHt9r1y9StJzfWU63wMh3dFUtSr76+YmphKq4=",
+    "churn_probability": 0.808,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "ImGoSztk65GAnl2qoiKiVlZvXRFLWETlXAx9QHS/4zo=",
+    "churn_probability": 0.8076,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "FJeiwhEhijj6winUZfdW5wcBgZObVJiAIi2OXaWgPus=",
+    "churn_probability": 0.8068,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "rsN6yy2ng5jRk6yABuUKQxvW8DlME8luvhbiw+TMC6c=",
+    "churn_probability": 0.805,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "zltAydcclzRtRFD/mztGewJQPyVNAIqSRuTkoB+bfEw=",
+    "churn_probability": 0.8045,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "3X1vnELLat/IB8epYGkDWt0vWVWjWxI7LZcogPncxas=",
+    "churn_probability": 0.8043,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "RN9gVrCgeGke3c5nua8VhQsHV5a3/jsMRhtwQmOfCvA=",
+    "churn_probability": 0.8034,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "XPT8pMnXb2OEPaq8yvhOoasdSImjO/torOo6BgTHpW0=",
+    "churn_probability": 0.8028,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "OSHAAxQ4kfrFY1vGhHTW9GdQNw5GWED6JlNBRD9fc0c=",
+    "churn_probability": 0.8028,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "diSEDnvKwr+v9wpBVe+KUmgq2izdksvldRG8uVFoPTY=",
+    "churn_probability": 0.8026,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "onboarding_channel",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "hjuykwbsAdt5cTnrW+a270hY5pIugBzRGzJf0dN87Qg=",
+    "churn_probability": 0.8023,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "UptgqJ+9BmBQAIr0rwR0Ve95uJqo7eUJi6oEquj8hzg=",
+    "churn_probability": 0.8001,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "qI6EgtvOPgGgiuncOASOgc/60GvOimoVU255UCOX9dg=",
+    "churn_probability": 0.7997,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "rQB06Q5a585xP57Y5oNKWZjHrr59l8JqZQmJyyr7/gI=",
+    "churn_probability": 0.7994,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "k6b8o3XIWydB+RKzqJxGf9IOBbUw5mOZ7GsBUCNi+JQ=",
+    "churn_probability": 0.7983,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "X+LsePjO0ro5qiNgP6pGqixrZaRLZsKR7lYau0V4rLo=",
+    "churn_probability": 0.7973,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "xhKWW5pBzA6YcHHWzbqNaS3+o7u40ze43aIwL6J9Fi4=",
+    "churn_probability": 0.7967,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "0xLVZzXGK5MCyK8u6ZCkUZ9OCQsj548enj7kcvzolsM=",
+    "churn_probability": 0.7964,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "4hMy0dg05GMi0eQN/dFy0c5ZHFDjJ3HNn6eV8DVfu3I=",
+    "churn_probability": 0.7949,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "onboarding_channel",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "IbZWaLxC16Fsy/GJ5hCGr20d93dFfASUeC34uLJJbIU=",
+    "churn_probability": 0.7924,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "unHlggsG4n8z9K5zmL1EDLvgV6xaulbHZfm9X+ecnqo=",
+    "churn_probability": 0.7909,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "xT7jbV1pSgQ6aLoNLIEYi9tFPunHiEqmnhvfuc75t4M=",
+    "churn_probability": 0.7907,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "m9yCDO3RcKSM/X6KmVNT07FocqVzU8fRHBxQHcwmRaM=",
+    "churn_probability": 0.7885,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "SLI0fjCTIUGsDJZgEJ3hZ3sH8v0UdhApNsNwXy3x/xM=",
+    "churn_probability": 0.7866,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "r0x6bQsh48qNhHUow2JZ8iwRlVZm+Yz2ARLsY5vkDqI=",
+    "churn_probability": 0.7849,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "Nhyhn1g0UaJzB4f1w/3gXU+5k+h9V072mpBnjtf7EP0=",
+    "churn_probability": 0.7836,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "fi49+DqBp8z3NRbe2YQ3bwpebMYFMHaNvIO1AfhHVx0=",
+    "churn_probability": 0.7802,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "onboarding_channel",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "sEm0znUQxVQcEF5xGrekmjuk13PzuhzV4Y0tLs+1smw=",
+    "churn_probability": 0.7795,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "x12PORlymd7Kv7cTv2ihdQZIZoG+YGOqsXiz3VNPQog=",
+    "churn_probability": 0.7787,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "mb09RvmWul9MRnZOJt6mktKTXSri8K0vTrwXZsBAYN8=",
+    "churn_probability": 0.7785,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "onboarding_channel",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "CV4sCZUi/IJv2FwEnaazx8lP43BKahkLKKPJ0lN7eZs=",
+    "churn_probability": 0.7766,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "onboarding_channel",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "LkQylGL/qlTpDYqvCEIvU+hq/4MU8f7CgPe1jzyN7mk=",
+    "churn_probability": 0.7745,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "No+V8h/n0xgn5hAklbhFiQDIAR3kreXGrJdUlVfjCdY=",
+    "churn_probability": 0.7744,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "EzgEh1vFtpJIdoyjNjJo1froRj7XFvgjg9IWW2TwxXM=",
+    "churn_probability": 0.7739,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "hzBEmqa1dmY/6EsQU1VG3OtoXwYYjbmvfCMt6pDSv5Y=",
+    "churn_probability": 0.7734,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "QH9HKKqs0cPuAR1ceolCGZQtrg6jKbnynuUl59OnQKo=",
+    "churn_probability": 0.7731,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "zalCiYrxTzgW46d/oQM8nEHkRGMKP8rCPYBHDXlogO8=",
+    "churn_probability": 0.7709,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "D1c9xNpba1x4j0FELg65AkfOj4YWHNCrlJ3ygO6jfJk=",
+    "churn_probability": 0.7693,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "Wfwgx9B1kolVzdEjtv5I4DaTp+Ndzssq5fo3J/CoRSU=",
+    "churn_probability": 0.7678,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "wjUuDyVBsCskU9JDWcaguwOLWDE5QUPPydKCcpa9rWk=",
+    "churn_probability": 0.7676,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "/OIUtCh6SF5YDwo18378UxRmRxGMotIKS3FygIVJP/c=",
+    "churn_probability": 0.7658,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "HodX47xnoExGgLNVAduVgkEKbpK7+7yMFWXBGPgiZ1Q=",
+    "churn_probability": 0.7649,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "Pdlzgj50V5Mri6RsCRLwGQ2NHRkkz4BRrsLQ6PWckCk=",
+    "churn_probability": 0.7649,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "e0i+r4p6pV2X/xnkrQufooOa4k1UWrP2wN6uLLycmbM=",
+    "churn_probability": 0.7641,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "Kbo6G8fvad1B6l/idx8HctdBDnDffw+QpZ7HFRR9VVg=",
+    "churn_probability": 0.7637,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "z5eo0wx42Ovx4bXXdD+Egoz3UwBZa5la/LGcggmeFHQ=",
+    "churn_probability": 0.7622,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "YZzzIhU1YZAZ209jQb0UBjf3nJCFxnK7jfqZ4x4OIdA=",
+    "churn_probability": 0.7619,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "JYBVPNTZKoAOtLttJEp7R8hleVtNAOoncvsCyEnt+JE=",
+    "churn_probability": 0.761,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "6DC+r2Mou3Pm9TZ8WU1EplqMRe8GJyyv1+s7BBv//IA=",
+    "churn_probability": 0.7588,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "xrwMNFkNqR3VxitC7mzoGy5E/rhNrIEw3ux2xHSc/d4=",
+    "churn_probability": 0.7582,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "huwaCSrnt6SjMsp4AWWgZrZgExA6zHSAYtlHX5e6sL8=",
+    "churn_probability": 0.7554,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "W2uJV3YC6RP79wgCCwS3NocyZFPFfNjgnn5InRaORys=",
+    "churn_probability": 0.7547,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "Lk6ZynvCcKSrinu6I1GAK7Gl0LRzC5C6H34rKG5WDLY=",
+    "churn_probability": 0.7543,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "rb/LAxVTKXtYUW25mNd9GyzcQupUp9egVFoq/5eyXuw=",
+    "churn_probability": 0.7538,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "x6gI5NBslPI4+BZzUTEsXd6ztJe38wpmfCxDp1eLIVU=",
+    "churn_probability": 0.7537,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "4nahjJD6Mek7SvcKYD6769v+G8IN1vuUHNGWmmiREsk=",
+    "churn_probability": 0.7537,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "NVbocQEs1F1N4sLzvMmGYAYL2Xk2ktEw3EJFtisgSS0=",
+    "churn_probability": 0.7521,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "3ryc+5MsnwrtCwyM7ShIkBsgbj/eDnbjmbxj9cgCEGU=",
+    "churn_probability": 0.7521,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "v2VZcM0w02c3JHvaKDQEbKsXO1a3jFxe2kvxou6P5NI=",
+    "churn_probability": 0.752,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "PsatLCgAkzDwx/91FONkVGKlTc83lkSPZvondaSxEZs=",
+    "churn_probability": 0.7516,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "DJszFAzbR5YrGP7wlnulEFa/zp+t+L1c433PmFwWhGg=",
+    "churn_probability": 0.7505,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "Y3Z3hCUyFsU3hV40ztEhQqz/LS4ds9QibpT3x4Dlgrk=",
+    "churn_probability": 0.7504,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "4pFIa4Qg0WAnpTMaDb1kNJjHPWCawcYkeyQCxB4DrSU=",
+    "churn_probability": 0.7497,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "zB9rA7tjBdfjTQ3ijV3AKqFipbaDPg5rsmNJ/dPdADI=",
+    "churn_probability": 0.7497,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "6smFRYb/j/EdxgjMDnW+jC9WyKnIua/4xCdONE0CWZc=",
+    "churn_probability": 0.7496,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "xxyH1Z3OQSs95Snw1KMBDIgG8HWJ4gGmrJwnyVcMSlY=",
+    "churn_probability": 0.7491,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "1N5mwpkUhnSJlSqGdpYCkwML6cx3aTlHW3xROnrm1rM=",
+    "churn_probability": 0.7489,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "tkaf7BmuEF6ebfzRhh+arOBLZiYgeNXEhQwMngNJSp0=",
+    "churn_probability": 0.7469,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "1JDpZurwl3W+VqTnKQXPYf5Bw3c+pocGai3FapqT0/Y=",
+    "churn_probability": 0.7462,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "avg_billing_cycle_days",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "fxiWSCeoq0aeeQsC64xDJs4+rEFz7DMEZKgD3mctsS0=",
+    "churn_probability": 0.7461,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "1nxuQgTvSuY36yG/WTyvWaD0bM0kC90+Mu4HCWJPEvM=",
+    "churn_probability": 0.7449,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "LTQ6+om4PcC1VmnHRON/bckd/OCU0gZboABZ+ZLlPwc=",
+    "churn_probability": 0.7437,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "GSQDM7k3GFih0c2JtTMSL2pmJNdrr3EQ9nrs2X+lGmY=",
+    "churn_probability": 0.7436,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "6Zs0EozQws9QnON9OPGJ5h6RN/OEh0JgAzccU4OhnSM=",
+    "churn_probability": 0.7435,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "HCmdaP6FKSoL1XvaaBDtniBUkWSbgCA+HSYPHPL6EAE=",
+    "churn_probability": 0.7407,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "v14K/uqbejQvnrAMaf9Nb9+QRcpRmLc11/qaaOkmF78=",
+    "churn_probability": 0.7407,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "b/op0S4hm10PVfIKns2DXvxvkJ1LsOxEmNk5fJOD2Ws=",
+    "churn_probability": 0.7406,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "usage_volatility"
+    ]
+  },
+  {
+    "client_id": "txl07eSVwNazV1VP/U7S5OqlFU+0lIoiTirz2KIJTHo=",
+    "churn_probability": 0.7399,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "MeXrErPJ+U+Dc1joeTZn/fljbEZX5OjtV7bp+UdkUwc=",
+    "churn_probability": 0.7396,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "vDd5bLlKL2WgLdtIBrW1EHwsizADI8sbl3chFEXXbIU=",
+    "churn_probability": 0.7396,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "Pc7DFz42DvPBBVOLaJlr9mizT9Y+VO+scHuXkwVZwkI=",
+    "churn_probability": 0.7384,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "/wql2JtExCQ5SWwyD5vyT0rFUTmfRCzX1+a9yssrmaQ=",
+    "churn_probability": 0.7375,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "P3fA5uZENKetf5wSzcQxXLu6XdfqgQdTj0xKCcIEbbM=",
+    "churn_probability": 0.7371,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "cM3BvSidLdpmdyKhcopOZB9mWIcqf4NQslBACGnEsqo=",
+    "churn_probability": 0.7365,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "xHOcQhBGm8GjZhlQC3Yw0L5oJdXe5FvxAOGCLk7dtMk=",
+    "churn_probability": 0.7355,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "i+RIKrtYbcftODrLh5KtqbSQrHP5zI8xLQkb2knkEWE=",
+    "churn_probability": 0.7351,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "2PMVX6Jyf9AyZAoKYoiDz2S8IJmef7znlSe42yrK43E=",
+    "churn_probability": 0.7344,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "zeDGddgwbQecI0SY6lKBSl+gzu4KspDabcVMRKVwg38=",
+    "churn_probability": 0.7318,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "onboarding_channel",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "89UUQ2I9z0oHnBZU73Q31hzAsnd7Hk87si658p65k1Y=",
+    "churn_probability": 0.7309,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "FLbHJTj8JVUFtYNs52jgQUBt+xesujHWsxf62/5Px3c=",
+    "churn_probability": 0.7299,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "oqu78QEyNX7+Gsd7wKKuMddPAGWyO5+CKJo60u22zFA=",
+    "churn_probability": 0.7296,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "3dF9t+iC0mjaOhuX9U1noTm5n9EsuMtqdRudwGGMGtg=",
+    "churn_probability": 0.7294,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "onboarding_channel",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "2D4x+BJv+5ZQQG03DFanxEwbVWHz6cT+qZcY+JrYldM=",
+    "churn_probability": 0.7289,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "nRq+ILs/czOknQDOo946tllBI1dEmzRMSYThdtv7Z5s=",
+    "churn_probability": 0.7286,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "XXxV37n2rjYAzX2Fa/722vJf4CL5Fco8vEFcHXRnOZQ=",
+    "churn_probability": 0.7286,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "5h8fB01oXqOWHeOy0CoPEQDmNHmH3xYzKn1lka04iIQ=",
+    "churn_probability": 0.728,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "days_since_last_payment",
+      "autopay_enabled"
+    ]
+  },
+  {
+    "client_id": "7XpAsAC0h94NzYggkyau3pWHx1utScxovMBprZhlw6U=",
+    "churn_probability": 0.727,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "SRdQfoopoMgtLi4HCmjM/rC0zf4xsRQR03fwLkyzcvI=",
+    "churn_probability": 0.7269,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "rdafNpnGBcvQZmwJlSqb8egJ6VQP3fQzQyAA7HRGrVQ=",
+    "churn_probability": 0.7268,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "avg_billing_cycle_days",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "2IPYZAdf5D4iOowd5bSgo/s2/6vL2OCV+jtSHM8R/10=",
+    "churn_probability": 0.7263,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "dG6sk48X627Q0pb6R6Vlu96/2FtDC4YZSi45JaFisfA=",
+    "churn_probability": 0.7259,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_volatility"
+    ]
+  },
+  {
+    "client_id": "JxMiuZ8A0FCznFIAx24Svi7kpSdJ1NaHaCUhwvfLyJU=",
+    "churn_probability": 0.7254,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "z80dUvAZob4RseA2MvDlDfNY7F9XwtHFNcsRT4wubOY=",
+    "churn_probability": 0.7234,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "XvRv+2XlXuVtFQ8drk8srxWGATVkjJgMbNpbu+t4rF0=",
+    "churn_probability": 0.723,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "9Me/F4/IW9rJOHmaQFmchOtfUAThn7Klqz2VWfovp90=",
+    "churn_probability": 0.7228,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_daily_avg"
+    ]
+  },
+  {
+    "client_id": "nzEg1o/7g7j9jZgX6+YItH+2CHkhefXYbQn29O1G1R0=",
+    "churn_probability": 0.7227,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "sYVoQpyoVqO0OvfHXGDbwZDIzBeWPhSjIqbwbiSjajc=",
+    "churn_probability": 0.7208,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "OvT66UGkm1j5NotDAfiqHVZOlyUt8IFXhLT2LheBjDs=",
+    "churn_probability": 0.7202,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "tEEfu1+XUtXg8T7ebNdkciTgbhWOBOMO6MFSZ0KYOl4=",
+    "churn_probability": 0.7201,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "q0UY9oWHN9AcS2sHU770vYB7Ry2dh9XC01VUIM0DWqc=",
+    "churn_probability": 0.7186,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "zJj/KNhZ0HsYS8/zrjwRXT+8xH4Vnhz1M1qgOtXDIKE=",
+    "churn_probability": 0.7185,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "9pw287i43eJ3bzF8qp2hoUHg/6l1UdTYOT15wPwqTFU=",
+    "churn_probability": 0.717,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "DDaqushA7rkYZm1GhISt9oJWn5RjuYcvCx0xXO/BSJ0=",
+    "churn_probability": 0.7158,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "605jLYrORESEyLETPzhzDV+oUralCcwb35enw6RaX6I=",
+    "churn_probability": 0.7155,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "XxA9filyuaOlsOJ8f/NbIZ3eOoQkrMPLaFtXhTrGhMU=",
+    "churn_probability": 0.7151,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "9TLbWnj3i+/PfFlBZeS8vpxiFJC5OEXccPOmkx2fw6w=",
+    "churn_probability": 0.715,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "hc1m6Y61fGDPaofsBlE0aRS3ulhr87CAdZWGKoEiVZI=",
+    "churn_probability": 0.7145,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "AlhQcRS38+BEQBOeZg+vjBGDQ4biMH6r4Zhptr/NnpM=",
+    "churn_probability": 0.7124,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "0/h/mKIQ3CTPv+LxprITyX5xQ93qru+eR20orej9Vzc=",
+    "churn_probability": 0.7115,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "i7krZo/+PpSEgJJ8+x+lTFCmqU6GSiXrZX4p1x9aLgM=",
+    "churn_probability": 0.7109,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "CCfqIgKdU5hPCQ+m9+JMNcX5x5OVa7QI8lqGrJtzG1Q=",
+    "churn_probability": 0.7107,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "usage_volatility"
+    ]
+  },
+  {
+    "client_id": "h0JvFjW2PS9NTlqj47spkmd22yv7zpeK/wGdtu0/b1o=",
+    "churn_probability": 0.7099,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "ZVLC2Gze3Iwfdm9MjtXMShX+Pf5Z/ZTvE/G6MqJfKek=",
+    "churn_probability": 0.7096,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "X5vFuOybuzpbt8awVpK34Y/8gO6vC/paheLfjZ+Zk3g=",
+    "churn_probability": 0.7082,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "sw7Clg05DeW9TkvRjZ7sH66HCQ9d2n2wrITCz6A/vCQ=",
+    "churn_probability": 0.7073,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "YhoL0nygf8Ie3hJaOSXzjngP/GWddFi6/jOInpQL7a8=",
+    "churn_probability": 0.7072,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "cWALaPBj5t+ZeO2uR2LTVF/Z1olCb6LjP5dm6/pJOUU=",
+    "churn_probability": 0.7067,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "E/dQqzWk0vvhk9YYLlCJlSNE51rEidRzeJKJKluaYrY=",
+    "churn_probability": 0.7064,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "onboarding_channel",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "YzA4S8tA5oarJ4rsRHEhQDOSpHIlude5iUzLRNasWyo=",
+    "churn_probability": 0.7056,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "3gIDYu/FLuCJN6ntUn6koN2ejv1glC5Zano0q19M4xY=",
+    "churn_probability": 0.7055,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "bE3Y9WeX1kqnkFUipFwogIhhWp+ET5lP0ZT2S8Z+aiM=",
+    "churn_probability": 0.7048,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "tUlgs74RmXL8Zvi28wVN6DfA/LosINAWRgAMW0a+EFk=",
+    "churn_probability": 0.7046,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "pxQqTbNmnkC4U7vjeN4pIA9A6f/YI+kZFbgSYMn7mak=",
+    "churn_probability": 0.7045,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "vwAvMxe7/DUd/2cNuaq441BdhdgSla7IkyLPLJpeQL8=",
+    "churn_probability": 0.7034,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "Vc43LbzixeBkI15yJTKu/tGltxB8vb7Gkso1IvnaGkY=",
+    "churn_probability": 0.703,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "YbGR7+Ti6HBNq8180HldJW3N0gid/wyLtayc/ca9B4k=",
+    "churn_probability": 0.7015,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "onboarding_channel",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "S1fA82aQoYy0xCjENhKW9jjgKkeGBgGObZChRD+2nZU=",
+    "churn_probability": 0.7013,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "ehZoELh/NPd5U1v2Py5BGAzm2hKaVFpj2oymHuWrwP0=",
+    "churn_probability": 0.7006,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "bxoZPl2LQscnkxp+Q1Py9ttkWAmJs4iXf5pZW3YDBFU=",
+    "churn_probability": 0.6997,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "keH1lOuun3+qT9AN8Rq2tpWV3bq0zDjgNpRU27kcxyo=",
+    "churn_probability": 0.6996,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "OIKfzylkOSPZ/nJnMC7asOo1kHF0OZG40W9giKHEOlM=",
+    "churn_probability": 0.6993,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "P2PHgnO6XFbLM0jYraejYLVNSorFZRzhBhijaQY/mQs=",
+    "churn_probability": 0.6973,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "MxoQQ/8w382GU4EjN2aeG7pbZYyoWC2nfP6bZp9qtSE=",
+    "churn_probability": 0.6971,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "WjL94EL4y/9mfhRQESE9MvMLrkzmIQIc0N79cHA038w=",
+    "churn_probability": 0.6961,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "UyY7Dzg1szwIwE/mbdb1L80D0ZiMBwSMcfwvnzBuoXU=",
+    "churn_probability": 0.6946,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "1HVbb4FAL7I7F7LvzRdDJz4lcLdDwqTPzguyXij068A=",
+    "churn_probability": 0.6943,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "7+TGp5pe7zE4nF2sfEdW1pJkEUKj0ab65mJ/rMzkwhc=",
+    "churn_probability": 0.6936,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "XAV+kwlmJ+fuKM2d0n02AKp4KWCft10+2hEC92lFbh0=",
+    "churn_probability": 0.692,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "OKIwPGOakNjjvfBCbgel6LsawISSHJzml8lgj1FSbXg=",
+    "churn_probability": 0.6917,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "eYpH9ffJ2MDLjouBVrTnzqabOyV7f8ei9fxU1hzGx0A=",
+    "churn_probability": 0.6914,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "kibTGCakeNkvU5AHn/dB2JQoRx/at277Ws6Z7PcoDig=",
+    "churn_probability": 0.6898,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "W+peoyzaZ4oUdk4+AyIVN9gttdLqAJGlHVpytQWACcI=",
+    "churn_probability": 0.6897,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "78/DQrUoMN69YwOI1oUQq1lYfvsdHagzDaMJsxpzb4w=",
+    "churn_probability": 0.6874,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "YwVBcefPomso56AoZhqADgDeIQlzq/QwsWOx726NIqQ=",
+    "churn_probability": 0.6867,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "EqrfnAyYeqskuK/oJy79Mitk7ougiEwFv0B+QsjOXxI=",
+    "churn_probability": 0.6861,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "qIA87IiJN5KoyrnjViL/LIjE6RrCrSATmhUZrAzHsHA=",
+    "churn_probability": 0.6855,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "cXCpUv0blZu5F4lZNh5UB08lLsUECS6pxLUo1T31QwI=",
+    "churn_probability": 0.6847,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "mrMKHpHByMUrC4YNsIGl6SK3KLSQuR+nOt9uXbTcQqM=",
+    "churn_probability": 0.6846,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "rNveS59Cb4/ky+HPmFkPRvV3IjS+kyGORwngRe4Dawk=",
+    "churn_probability": 0.6842,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "q1KhWUIemz8uc+hARxVzyDQFpSqlsw2oWr5ninAhZp8=",
+    "churn_probability": 0.6832,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "J4zl6VBNtl6fMNZetoGdNv0NAmEHIRV6Rb/kJObLjy0=",
+    "churn_probability": 0.683,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "TskO3jz6/sYSt6BmAgZFoO3dY0nH4YLStPDtzxItVa0=",
+    "churn_probability": 0.6826,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "UmkKV3Q223MT2ZZWJqt3VYeX1/1AO1yfIzJmL+P5Ooc=",
+    "churn_probability": 0.6822,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "kvXMVYBXhGT/l2KQRhWocIyAr7+AEWmNkrxOgsqUMZc=",
+    "churn_probability": 0.6816,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "p23EWTlBi4BzL5dJyQwSWZuwUYg0PqHJr4cPO0GXssU=",
+    "churn_probability": 0.6802,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "vIynd+iXRqBYubhI/WeBnr2fs/DjJhisjHIhrkf6mNM=",
+    "churn_probability": 0.6801,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "/ugmqGbZzRHUqOx+yPgXU9gziuJb2PBJ1iZ5FvtK25k=",
+    "churn_probability": 0.6796,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "fPbY4TG4yr1sce3yM/c+N9wNdoLFWjbXLSma3QKt0yE=",
+    "churn_probability": 0.6794,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "mgmmsWWOLsf0QSrCaYbZbrHFsLcVCHRZQ3yGF243w4g=",
+    "churn_probability": 0.6792,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "5qECttOscxh2s3Hhs9BWDp5+junLTUqZ5a/WNYmJ/Vc=",
+    "churn_probability": 0.6792,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "ZFh5iDFAc7x807VbOHxwEFU+lQmyuxuscudQsL4kZC8=",
+    "churn_probability": 0.6792,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "i9pnLut7jKDMQopGCiAV5AYuILcfOXdNH6DMkD/trRU=",
+    "churn_probability": 0.6784,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "fA9dEms0azLeSMmlFVmYtg14cedMVSC9Bzzr2H33UjI=",
+    "churn_probability": 0.6777,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "9n+Kb4YDZMEVXrf/pAkGaWd2cXRHgzJaed6QDfISs9I=",
+    "churn_probability": 0.6777,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "xZPlYPK/t9WcUeOehURtOZXtOGgkPPSTT31uvXULhkU=",
+    "churn_probability": 0.6763,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "2Jeb05ZeEl5AuFNl3WIhqjeU8h80bmkQoesmxhK62oY=",
+    "churn_probability": 0.6756,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "+Fq+NQu3vNebNuLKFj39sYLbFZWy/Ht7MYXtr+vx9FE=",
+    "churn_probability": 0.6755,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "gnv+iKhsKqXSEBVYaByT1budyZQcomgllTxX+M2ICBM=",
+    "churn_probability": 0.6752,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "XxfarfTt9Dh9inQqBjeMfo1niuc3Tv7zrOjavLgLrVE=",
+    "churn_probability": 0.6752,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "S7bT0kB6YUl9kznPqHBwltudGkLsG83QjbWKJClv4B4=",
+    "churn_probability": 0.6723,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "dPAHef7gTReIa07IvlwiAFj1+fQfhj0Jt7W3ENj0DrA=",
+    "churn_probability": 0.6703,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "jmk2SrtXYoEEDAyT/sP01CiqNxc2Fatce11pbQpkEjc=",
+    "churn_probability": 0.67,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "usage_trend_diff",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "YFw8O2wYP9iNQWlYN1ImqWk/En8O6ATSCZ6NA8XyVPs=",
+    "churn_probability": 0.6698,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "r9JmYadIm1h1eZuyMkQh9sitW0XJC7kTG2+WMocLg4E=",
+    "churn_probability": 0.6696,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "2NSmJGpekrTz7gMd26DQwB2jHpWoWY6AJ2Io5KvmqEU=",
+    "churn_probability": 0.6696,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "uWWfsJCrtdJXn9/y716S8Hlw8E5HH92pIGuQcRv/5GQ=",
+    "churn_probability": 0.6692,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "activity_ratio",
+      "usage_volatility"
+    ]
+  },
+  {
+    "client_id": "fye3flspxPJaP5qLcQTe8uG4oIG0sKOUsnJ5wCOl10A=",
+    "churn_probability": 0.668,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "o6M1qpr4QaZigyWmeE8DU0vJbN2MhnEsyp3Ys5Qn1ZE=",
+    "churn_probability": 0.6673,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "Mf2x+4+VPePrAb9cp/KiFBcyaNaUMMfa0ACKviK0kDo=",
+    "churn_probability": 0.6667,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "egu4H2KeuadD+JQzet0SVGiKsP0NAyJVLu88gEq+BUE=",
+    "churn_probability": 0.6661,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "hzdyHusU4B++b8/xn7wmLeG7nWmyRE4KrlD1R1DPuLI=",
+    "churn_probability": 0.6661,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "M4tGxPOePT4RrlGSC1IZC3i1LSCgmcJEuvLTGRdeJzs=",
+    "churn_probability": 0.6657,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "WIYJhES2XG4WRGtWUZWQ3OdTfN3VfDCSjJPSd4sindc=",
+    "churn_probability": 0.6646,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "i+wJxDod0/5TIwFuOhwtbcl99rZ0n9OVZjpJM5etqZ0=",
+    "churn_probability": 0.6646,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "sRxARFZgulQCTSNcaWmKFZOe/Tch9K+uqL8ECc67+fM=",
+    "churn_probability": 0.6646,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "usage_volatility"
+    ]
+  },
+  {
+    "client_id": "qdfmi5fXQ3Ddwi1tG4k4VospxGAX+54GyKR7VEBiUok=",
+    "churn_probability": 0.6636,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "rzOVPWc5uNhbvNI7yPkjL+1Y8EGN7FNT7cAmnVrAJL8=",
+    "churn_probability": 0.6632,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "I3y2ssb1Sj0zrXktOrq0+4W8Qh77Zta0QZUvO5NCLe4=",
+    "churn_probability": 0.6622,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "PurPsdx5H9rDkjJiCqBgz2htVPF1yFp85l70+PFcT3Y=",
+    "churn_probability": 0.6562,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "siy/HwnLz4tRe1O4T36Ojbmq3dWVRLoLcswhBErgFZ8=",
+    "churn_probability": 0.6558,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "r42+FHvOiyGHetfPU6wsASCexiQCMxeMWJ6no0CDHTg=",
+    "churn_probability": 0.6549,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "miZQFmeqShof3+XuY+ogsDMppj6f9Alq+vdlq93dKGc=",
+    "churn_probability": 0.6541,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "NHnoRcO7IdjkrnllRoQoHPDgNiFtj8XLuhcR11NoWFw=",
+    "churn_probability": 0.6537,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "kcVXoI9l0vvUJSLlWZtfy1dVcu11FweuPPvg0C0QV08=",
+    "churn_probability": 0.6533,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "VaK43pIKRW1AFrgk85HWiJ3Kyq7pXctuV01qou8N87k=",
+    "churn_probability": 0.6525,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "3sNUsSlSCSsDT5ya6MYjLTrsSC0ljqptzFCP2kQrm3U=",
+    "churn_probability": 0.652,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "14qwUB9Att4wz7m4GxKtzmLA3kaQvJ+MnYLHmV/Mukk=",
+    "churn_probability": 0.6491,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "q09MXfm/IwwH7eHFhEKV/SokYgP8P2RxSiiZ8aK/9Dk=",
+    "churn_probability": 0.6485,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "uFTpFEkvyzAAldPxfpCH04OenZ3+9PzMAmwnhitz+WQ=",
+    "churn_probability": 0.6483,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "hCO0yU6IGQbuAqcTf9Bhd2RiCaucV73QNZ7VhmDiVwA=",
+    "churn_probability": 0.6458,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "JJRUcGhxoZcgNWthrdrVL8iCDF4JZbWNvsF/CV5stBc=",
+    "churn_probability": 0.6455,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "XoGO4tzV1R7J0JGu7K00H+nQHFkqqnX6keEfczFEv1s=",
+    "churn_probability": 0.645,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "jo2tCW9DTdaGKpa/saMGs5Ssd6uMGIHi88ykpTDh6xQ=",
+    "churn_probability": 0.6449,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "xPQyG4f9L5QKd7PNax5x4WadX1QKLHwlW4mne9MRgow=",
+    "churn_probability": 0.6433,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "UZnYdnARrZsn/n5w7IEONokmVEHrZqoOzsv6V6L3EaU=",
+    "churn_probability": 0.6426,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "cost_per_active_day"
+    ]
+  },
+  {
+    "client_id": "G0N8dv5i0cVXWztg2DwcaoCO28Q/emYZ2A6U75Mid4I=",
+    "churn_probability": 0.6423,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "8qb2GTWRuJraTdbTM/mpScLbCBTY3/bwkFbhaFs8c0g=",
+    "churn_probability": 0.6421,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "m1fQbtzBZ9z9LGYKgGkKUveBupoxKWX0EIrVUfbYij4=",
+    "churn_probability": 0.6418,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "k/xsPKeqkY0rZyRkxBy+Z2qh1LDnZjIxDon4P2aosN8=",
+    "churn_probability": 0.6414,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "BOnfkCwI4BtkGtEHnzRaL8F2Ho6nsG5Q2mnOa38Ut3g=",
+    "churn_probability": 0.6412,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "billing_tx_count",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "6DvXBGsoytUc1EByaUF4bfJqseMVmSVSlq89R4/fDi4=",
+    "churn_probability": 0.6411,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "sLEc25Otd3Zz23Zv6Ypq7iR8UlwPosYIHmMIi3mM0NQ=",
+    "churn_probability": 0.641,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "Mz0el9adM0+QmaKyKulTgHyeUvBKq6BItzi+qAyWhAY=",
+    "churn_probability": 0.6404,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "Iem6aaPjAw1Qu3o1LITWx3wYIBn+F34gkQcZAy2J2zE=",
+    "churn_probability": 0.6404,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "usage_volatility"
+    ]
+  },
+  {
+    "client_id": "ChNIFrB7Xsa6cldH92UCIYKHfQjnkvPAM+5Bsm1siyc=",
+    "churn_probability": 0.6394,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "Ff56DHZOxTQ838D6Iq3pzy9U6FBVIFbt7pGExyW8Z6U=",
+    "churn_probability": 0.6394,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "d4QJ1dFin/TCR2qYnEJkveeBN+RcgrpTk1urswAzWtw=",
+    "churn_probability": 0.6392,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "uhEkft9Ht4TsUF5wBkmmZbtbaIVESVfiUnMlxHYl0HI=",
+    "churn_probability": 0.6391,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "8vGev9IiUO+QE4kR7v8IQ4ZDx7h0wbTLwcC0FUlZC7U=",
+    "churn_probability": 0.6379,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "GbTvmGK+KbtKC2i5kETkLxwrl4sapdaWeek6Q43dFgU=",
+    "churn_probability": 0.6374,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "J8xrsK6PYrsjEMAyaDys/k3cg0IvmZZ0BuVm0pucZBA=",
+    "churn_probability": 0.6372,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "bc5NBa5m1L65btUb+OsPPXxtnYf+TQSiX81cg/8yhBU=",
+    "churn_probability": 0.6367,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "xAsvvs9hXQWmSTeqMS8GljXytDmoiRo5pMQAHpekCvs=",
+    "churn_probability": 0.6367,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "4iCTjC4QO3LPUbrMjRIWfal9M/CybXve+1QDc19QTu4=",
+    "churn_probability": 0.6367,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "jcLjWFpN2PL8gyoORyE4+U+OD8rQFPfB9DHZnsmKHF0=",
+    "churn_probability": 0.6367,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "9dQmkFTdLnw31SeK9x3ATnZKpc+IVBEMXKfpx9/2UGo=",
+    "churn_probability": 0.6347,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "P0tV13mBN005oDlXLx9eCuPnGl1NHLOkqQXvqy3r+HY=",
+    "churn_probability": 0.6332,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "AKa4ehh2J1L0BKJdIzJFJF2V/bJNLSoR4JSJgevVNCA=",
+    "churn_probability": 0.6303,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "rj6hnnmZwE2yabzzzxcHnyCok47ota6zdHqybfXn6pc=",
+    "churn_probability": 0.6286,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "XE7MhEA9y6Yt75Ago5mI5pW3/31PS+4Th+J6w9VZnYY=",
+    "churn_probability": 0.6277,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "VUDXD6NinhgpGkOaVfNqjYMUCRc1GMJz1+E25djwERk=",
+    "churn_probability": 0.625,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "zJhAu8gnlX3Dz8l5tub1UeZC0GT0hdnqCrwCYqnRQF8=",
+    "churn_probability": 0.6243,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "OJPmrD4+1yXiPL1qquzV8gQ/SpNeQ/8mP9/ewdvlbUI=",
+    "churn_probability": 0.6235,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "QxG1gIKq6jOgErciCFSRSLVO1l0W+U6NxOaM7OqmPKY=",
+    "churn_probability": 0.6232,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "UfbJSdt3Esftr0jIOBIcg3P5qnfkjhxpjrOJTEBWOd0=",
+    "churn_probability": 0.6217,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "23xKQZ/q9i8SzT2UQKNyjAt0NtJ8qEfISFkRlX7htoE=",
+    "churn_probability": 0.6212,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "9+wBtS5jxYNS6ZTS8QmPWzvvwQ6HBo48S2Xuvd/oZnU=",
+    "churn_probability": 0.6198,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "eXBS9nTLbM4ZQrmNRuSfyzionY5JsYKLB108dL1DuGw=",
+    "churn_probability": 0.6193,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "0gLcI3/2UdutEGXSiFnT2vF98YpLqTgI7p+Wea71/sA=",
+    "churn_probability": 0.6191,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "0vplkv3xcIpGdNCDjJ9xjduxBSue49GwyqEVqiV1Jjw=",
+    "churn_probability": 0.6176,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "2b346SELsAXT3Wf8BU0NEbMFp+Mgtm0k3/Eg4cfFAaA=",
+    "churn_probability": 0.6158,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "B6di5f9u0nyMMeY69jL8VTldYlQliLzl7BYhQ2whqmo=",
+    "churn_probability": 0.6123,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "cost_per_active_day"
+    ]
+  },
+  {
+    "client_id": "LoTwze6EwS4mk1snuLicTfYm4QG0BOxUOd0C4aAM5Os=",
+    "churn_probability": 0.6106,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "cost_per_active_day"
+    ]
+  },
+  {
+    "client_id": "5K7pzldLnu5y1gjbgyPmd71veUBr9wNWFByb4fe78LE=",
+    "churn_probability": 0.6091,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "AVNe/m5x0NQ5nQ/+1kM2b4RqCkBUhT8qc7dqWbrmyTE=",
+    "churn_probability": 0.6085,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "qS+WkNwZTTXRc/CPuOCeISpsRyAN7t9dMk/9FGCFmyk=",
+    "churn_probability": 0.6079,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "KEhr2O/lBrZZHQvUu1FsBeXqY6yuriUjzs7KJyvfDmc=",
+    "churn_probability": 0.6077,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "cost_per_active_day"
+    ]
+  },
+  {
+    "client_id": "URwRH4GV4vLtaoqVjcnNEsByhxLFVCt3OTjQ/e4CrZs=",
+    "churn_probability": 0.6071,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "6cs5EQQpI8ZolQAPgdIkMj8I8PvLosumXDYJwvejh8g=",
+    "churn_probability": 0.6063,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "zpHsMEe8ec5pVgqyucP8vn8Rk6W1KihAXXztlK85DcU=",
+    "churn_probability": 0.6063,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "famUGCHLz1LQ+TwZNZ+JoIVJiQUrwMXhdL4ptfD6QJQ=",
+    "churn_probability": 0.6057,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "avg_billing_cycle_days",
+      "autopay_enabled"
+    ]
+  },
+  {
+    "client_id": "TfQQf28HJMQqEUdbsMCs1JvZ14zeEhAosqyCuG/Drck=",
+    "churn_probability": 0.605,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "zS4ui+fABbEOTyPFebi2ymDMaWH4wdq74nx9BXKbpqU=",
+    "churn_probability": 0.6048,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "qJOLkz5AA/AYn4VK51aMu2IpSzjMxT6C9mMbVj/qDIQ=",
+    "churn_probability": 0.6035,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "billing_tx_count",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "FofmST69ZgROV7j4u/EI1WQ0xfp8NlS0PL/uawvZcQc=",
+    "churn_probability": 0.6029,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "oGyd/+hhdwA44Wjf8DKajkuRvLfQrpwDicoFS5yE9jM=",
+    "churn_probability": 0.5989,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "cq8Ta7B99VV+ERRFC23BfmbBegS5memPsJIoEo/YO/4=",
+    "churn_probability": 0.5984,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "ksW/Ehw21PjO2oKvDoRiyVI3bAtiPShCiiUBB4K+sdI=",
+    "churn_probability": 0.5981,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "VG3bUGIYYypH3OUjI8kIuawyLqFg7rt0p1CA/Uhssao=",
+    "churn_probability": 0.597,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "l117GFcgQvWcjvWAFJawT6hrcTp04EQkzI9vOMtx+js=",
+    "churn_probability": 0.5964,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "s7vSX7iikl+P1d4UteuuAzvuA6s3DPmZYfEVGXnC51k=",
+    "churn_probability": 0.5953,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "tenure_days"
+    ]
+  },
+  {
+    "client_id": "lDJdXtH3ccj2vr+4BjoRTWO7n8PAwFrfv7GpIAnOIic=",
+    "churn_probability": 0.5949,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "dzjEXcJXClT37qefwrhq1T5k6FAyg44UEaOrFtMgdJ8=",
+    "churn_probability": 0.5948,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "zcFAPlpEMh1BdGUaLZmfxgxyTZYvk3UQoeqk2xdkesc=",
+    "churn_probability": 0.5928,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "r9zSAg1Nu3vET7FICQ1hsLWZ6HpnvePv32Zv7UH9LGE=",
+    "churn_probability": 0.5923,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "6bfB90Cbml1fKFaQ/3GD/W1AqrD+05scPwYyZ5a8rao=",
+    "churn_probability": 0.5892,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "1U4OsilJEX6Z4dnV+l8BwDH2nKFWP4l+3UDtP/vLOtw=",
+    "churn_probability": 0.5878,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "avg_billing_cycle_days",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "fIoISWyaDNUk1LUdqUWwckvCib+CHX4TNeTkUJt1P7w=",
+    "churn_probability": 0.5852,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "rpleBWBffIWWxNAFoIqfyoq0UtD1gA7U8LUMcfsB1iM=",
+    "churn_probability": 0.584,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "AP43iSbnLbWj2RPzO174QjMiijrQK+ewOThi04drEU8=",
+    "churn_probability": 0.5832,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "dpbGDpsbD6otz43DCxx1MV8ioZZbtqdN0Aq/5q4sqHw=",
+    "churn_probability": 0.5831,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "HV+cQlSEd6tVb15HgvOjOthQKYdV4hIbyNAIO7xLwEY=",
+    "churn_probability": 0.5823,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "79gRUrUM5wDcuKMvHJ2h/98d+urbiqtPeS/plTb8HOQ=",
+    "churn_probability": 0.5816,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "region_zone"
+    ]
+  },
+  {
+    "client_id": "ZTFiJnyU3HWkCY8hC/G9OCCp3go5lmKtIhLRr6eW+d0=",
+    "churn_probability": 0.5777,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "YFMlrGe9zVyVqAwXit+tP/F4edNZgrm/It2XwjAvsFY=",
+    "churn_probability": 0.5757,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "v+DWXVGdHaPP+irc73kVR8x9l4bBQhaS+8So6JYinmw=",
+    "churn_probability": 0.5747,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "zA89LLgZG5LnTgfXn7lOjT5rKZKmJmMmyWELChohmnA=",
+    "churn_probability": 0.5727,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "YEa/H2PWR0Wwb1YnB9OXRfcCplHJj2DGyO+fUUyMas4=",
+    "churn_probability": 0.572,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "xTkDEZYTWO5OXOXg58k0U8fimL5E0ETLmeacGQMYWQk=",
+    "churn_probability": 0.5716,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "g/ty39GZdkgnDB7drpCecgTOoMZz1IKcOU6f0/vbr+4=",
+    "churn_probability": 0.5698,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "CCS/XLAvn1zU+1tNR4kbDfy2GA23k3TnDDEzBZ1mHdQ=",
+    "churn_probability": 0.5675,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "days_since_last_payment",
+      "autopay_enabled",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "anYS3oVxnanrCFZzqrPXnxo+pYo+ase2ipuSHaPSWgo=",
+    "churn_probability": 0.5672,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "5yz8sl1+OFDLpNe63EKOmYIa0YfRrBrhP0W53tapDnw=",
+    "churn_probability": 0.567,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "billing_tx_count",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "8jHXckhef/ryQWcRq/A1klba/IQBL0bc1c/FQjSpLic=",
+    "churn_probability": 0.5636,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "gLRU6ECrygdtcxrJPWqGuaqNnzQyJ1aYayC4oihEJy8=",
+    "churn_probability": 0.563,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "x2itsSc/IviqHuIowtbCyvzuAnffAgQzJuxK8q4DyUs=",
+    "churn_probability": 0.5618,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "GHAjkPlsX9rybAdmhouilQjS2rrUONccVquSieEZNAs=",
+    "churn_probability": 0.5614,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "region_zone",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "zrUbFbKYySDe/L7vKlhilUwndoKiikSwjVkTEIMqXDU=",
+    "churn_probability": 0.5596,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "fl1s+tIXI61O7+L9ZnUstefiNz9KmX2oesqAfT4StLQ=",
+    "churn_probability": 0.5593,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "billing_tx_count",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "+q/LvQF7MV/ccDkir5FPohvJQStMyk//tLZc95h6EDU=",
+    "churn_probability": 0.5587,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "billing_tx_count",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "LGWq/8dDrKm5uMPGRKk6CeXmwpxGq9tUl0hmAGyHDsU=",
+    "churn_probability": 0.5563,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "2lRnVZQBdnUD+5lSLKyp68kDYrgUhw7qlUwFMc85hR0=",
+    "churn_probability": 0.5553,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "billing_tx_count",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "Jpa52U7yGWf4CCdqglHtx12KYiBnKVAhWUvVi51HK1g=",
+    "churn_probability": 0.5541,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "gPeY2rTSJLcoppobhGFe1Ga7479YbeQgYqgYlinW7RI=",
+    "churn_probability": 0.5539,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "Mq6bqzcPMsGr9cj68vybnL2A+8YSadBGI2mtI9FP5Y8=",
+    "churn_probability": 0.5525,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "JAhJDWXwuYbHYPN3LvSCvEc8Nhl1uY2TOQ2GudFz8+c=",
+    "churn_probability": 0.5506,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "sdctemj2oEGp5h93yF31NTNr1y03ZWtz4EL2H4TbD2c=",
+    "churn_probability": 0.5504,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "+UahkzCz8OwewNRGiECyCsnLiBhw1VeCEqKWAiv7y2g=",
+    "churn_probability": 0.5497,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "billing_tx_count",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "PnZN4hwUXptz1gVFrOhuipkUrmhDzJIjlbChDV25K98=",
+    "churn_probability": 0.5492,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "billing_tx_count",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "99xWsi/gZSEr7fJdR4EySBplKJ1g6D+ty/PD+h7A8Fs=",
+    "churn_probability": 0.5462,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "activity_ratio"
+    ]
+  },
+  {
+    "client_id": "yO1dNhH51DJXs/tHTFguONlDvCem81vfCYO7qXogefo=",
+    "churn_probability": 0.545,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "F+6s/EFruZHSb0hliyQwof9Fe1aJnZ/GYK0/m4P2bBQ=",
+    "churn_probability": 0.5435,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "billing_tx_count",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "7tInSQGqaOYxNE9JdxNuXFsI7PFK4bB6igQ0di4y88E=",
+    "churn_probability": 0.5432,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "billing_tx_count",
+      "avg_billing_cycle_days"
+    ]
+  },
+  {
+    "client_id": "pbudltrk2+8JtIuItKQDmb1FWzgLxrjVi3d8J5o4PKI=",
+    "churn_probability": 0.5428,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "2oZFrRKNNb6gj8fJzxJEbDVNU5Pd5Z4JVoYZkfruLYo=",
+    "churn_probability": 0.5423,
+    "risk_segment": "segment_1",
+    "top_risk_factors": [
+      "cancel_request_flag",
+      "active_days",
+      "tenure_days"
+    ]
+  },
+  {
+    "client_id": "nwSAXhqRW9UnL05gOtIB4HyT0KB7ld4WzwGDqppIeks=",
+    "churn_probability": 0.5383,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "V/RzebtQK2MF3l9vm6VvqnEwXRpd64nTvsEG5oJvJNI=",
+    "churn_probability": 0.5379,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "usage_trend_diff"
+    ]
+  },
+  {
+    "client_id": "+ZGd5iSg+P7G9ayL9zZGz5IT1uxnXavsvvnz1uEcrI4=",
+    "churn_probability": 0.5347,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  },
+  {
+    "client_id": "49cDsTLw4wEiLgIv90SXToHs7Rg1lqSTSm5mwN8eC5g=",
+    "churn_probability": 0.5347,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "billing_tx_count"
+    ]
+  },
+  {
+    "client_id": "C3Aycv0IqTMhPeAzxT6RTtTT5KBa5bSA/YntBo28wUw=",
+    "churn_probability": 0.5331,
+    "risk_segment": "segment_2",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "billing_tx_count",
+      "days_since_last_payment"
+    ]
+  },
+  {
+    "client_id": "tCWmaWl2ZCn+/kkbRlbvpAMjDeEeW1QYTtzNqe1NGWg=",
+    "churn_probability": 0.533,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "onboarding_channel"
+    ]
+  },
+  {
+    "client_id": "LyfpHVcXK+Km2/ydeh9qlSmGsOGEcszqV0pqX5SWBCw=",
+    "churn_probability": 0.5322,
+    "risk_segment": "segment_0",
+    "top_risk_factors": [
+      "autopay_enabled",
+      "days_since_last_payment",
+      "active_days"
+    ]
+  }
+]
