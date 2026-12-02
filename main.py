@@ -159,3 +159,69 @@ def load_model_checkpoint(
     model.load_state_dict(state_dict)
     model.eval()
     return model, default_thr, model_code
+
+
+def ensure_dataset_available(
+    data_dir: Path,
+    base_url: str = DEFAULT_DATASET_BASE_URL,
+) -> dict[str, Path]:
+    """Проверяет локальный кэш Parquet-витрин; при отсутствии скачивает их по прямой веб-ссылке."""
+    data_dir.mkdir(parents=True, exist_ok=True)
+    missing = [
+        fname
+        for fname in REQUIRED_PARQUET_SCHEMAS
+        if not (data_dir / fname).is_file()
+    ]
+
+    if missing and base_url:
+        for fname in list(missing):
+            url = f"{base_url.rstrip('/')}/{fname}"
+            dest = data_dir / fname
+            fd, tmp_name = tempfile.mkstemp(prefix=".dl_", suffix=".parquet", dir=str(data_dir))
+            os.close(fd)
+            tmp_path = Path(tmp_name)
+            try:
+                logger.info("Загрузка витрины по прямой ссылке: %s", url)
+                req = urllib.request.Request(url, headers={"User-Agent": "IAS-POK/1.0"})
+                with urllib.request.urlopen(req, timeout=30) as resp, tmp_path.open("wb") as out_f:
+                    shutil.copyfileobj(resp, out_f)
+                os.replace(tmp_path, dest)
+                missing.remove(fname)
+            except Exception as exc:  # noqa: BLE001
+                tmp_path.unlink(missing_ok=True)
+                logger.warning("Прямая загрузка %s недоступна (%s).", fname, exc)
+
+    return {fname: data_dir / fname for fname in REQUIRED_PARQUET_SCHEMAS}
+
+
+def validate_parquet_sources(data_dir: Path) -> dict[str, Path]:
+    """Валидация наличия файлов и соответствия схемы входных данных (ГС-02, ГС-03, 152-ФЗ)."""
+    paths: dict[str, Path] = {}
+    for fname, req_cols in REQUIRED_PARQUET_SCHEMAS.items():
+        fpath = data_dir / fname
+        if not fpath.is_file():
+            raise DataContractError(f"ГС-02: отсутствует входной файл {fpath}")
+        try:
+            pf = pq.ParquetFile(fpath)
+        except Exception as exc:  # noqa: BLE001
+            raise DataContractError(
+                f"ГС-02: поврежден формат Parquet в файле {fpath}: {exc}"
+            ) from exc
+
+        if pf.metadata.num_rows == 0:
+            raise DataContractError(f"ГС-03: входной файл {fpath} содержит 0 записей")
+
+        actual_cols = set(pf.schema.names)
+        pii_found = actual_cols.intersection(FORBIDDEN_PII_COLUMNS)
+        if pii_found:
+            raise DataContractError(
+                f"Нарушение 152-ФЗ: обнаружены запрещенные поля ПДн {sorted(pii_found)}"
+            )
+
+        missing_cols = [c for c in req_cols if c not in actual_cols]
+        if missing_cols:
+            raise DataContractError(
+                f"ГС-03: в файле {fname} отсутствуют обязательные столбцы: {missing_cols}"
+            )
+        paths[fname] = fpath
+    return paths
