@@ -225,3 +225,83 @@ def validate_parquet_sources(data_dir: Path) -> dict[str, Path]:
             )
         paths[fname] = fpath
     return paths
+
+
+def extract_feature_mart(
+    paths: dict[str, Path],
+    memory_limit: str = "6GB",
+    min_tenure_days: int = 7,
+) -> pd.DataFrame:
+    """Извлечение и SQL-конструирование признаков через DuckDB с фильтром холодного старта."""
+    tmp_dir = paths["clients_profile.parquet"].parent / "duckdb_tmp"
+    tmp_dir.mkdir(parents=True, exist_ok=True)
+
+    con = duckdb.connect(database=":memory:")
+    try:
+        con.execute(f"SET memory_limit='{memory_limit}'")
+        con.execute(f"SET temp_directory='{tmp_dir.as_posix()}'")
+        con.execute("SET preserve_insertion_order=false")
+
+        p_path = paths["clients_profile.parquet"].as_posix()
+        t_path = paths["telemetry_summary.parquet"].as_posix()
+        b_path = paths["billing_summary.parquet"].as_posix()
+
+        cold_start_cnt = con.execute(
+            f"""
+            SELECT COUNT(*)
+            FROM '{p_path}'
+            WHERE tenure_days IS NOT NULL AND tenure_days < {min_tenure_days}
+            """
+        ).fetchone()[0]
+        if cold_start_cnt > 0:
+            logger.info(
+                "ГС-05 (Холодный старт): исключено новых клиентов со сроком жизни < %d сут.: %d",
+                min_tenure_days,
+                cold_start_cnt,
+            )
+
+        query = f"""
+        SELECT
+            CAST(p.client_id AS VARCHAR) AS client_id,
+            p.region_zone,
+            p.onboarding_channel,
+            p.tenure_days,
+            COALESCE(t.active_days, 0.0) AS active_days,
+            COALESCE(t.usage_units_total, 0.0) AS usage_units_total,
+            CASE
+                WHEN COALESCE(t.active_days, 0.0) > 0 AND COALESCE(t.usage_units_total, 0.0) > 0
+                THEN t.usage_units_total / NULLIF(t.active_days, 0.0)
+                ELSE 0.0
+            END AS usage_daily_avg,
+            COALESCE(t.usage_volatility, 0.0) AS usage_volatility,
+            CASE
+                WHEN COALESCE(t.active_days, 0.0) > 0
+                THEN CAST(t.active_days AS DOUBLE)
+                     / NULLIF(GREATEST(COALESCE(p.tenure_days, 30.0), 1.0), 0.0)
+                ELSE 0.0
+            END AS activity_ratio,
+            COALESCE(t.usage_trend_diff, 0.0) AS usage_trend_diff,
+            COALESCE(b.billing_tx_count, 0.0) AS billing_tx_count,
+            COALESCE(b.total_paid_amount, 0.0) AS total_paid_amount,
+            CASE
+                WHEN COALESCE(b.billing_tx_count, 0.0) > 0 AND COALESCE(b.total_paid_amount, 0.0) > 0
+                THEN b.total_paid_amount / NULLIF(b.billing_tx_count, 0.0)
+                ELSE 0.0
+            END AS avg_payment_amount,
+            COALESCE(b.avg_billing_cycle_days, 30.0) AS avg_billing_cycle_days,
+            COALESCE(b.autopay_enabled, 0) AS autopay_enabled,
+            COALESCE(b.cancel_request_flag, 0) AS cancel_request_flag,
+            COALESCE(b.last_discount_amount, 0.0) AS last_discount_amount,
+            COALESCE(b.days_since_last_payment, 0.0) AS days_since_last_payment,
+            COALESCE(b.cost_per_active_day, 0.0) AS cost_per_active_day
+        FROM '{p_path}' p
+        LEFT JOIN '{t_path}' t ON p.client_id = t.client_id
+        LEFT JOIN '{b_path}' b ON p.client_id = b.client_id
+        WHERE p.tenure_days IS NULL OR p.tenure_days >= {min_tenure_days}
+        """
+        df_mart = con.execute(query).df()
+    finally:
+        con.close()
+
+    logger.info("ПС-1 (ETL DuckDB): извлечено %d записей для скоринга.", len(df_mart))
+    return df_mart
