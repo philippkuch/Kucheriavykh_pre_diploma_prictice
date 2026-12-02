@@ -305,3 +305,49 @@ def extract_feature_mart(
 
     logger.info("ПС-1 (ETL DuckDB): извлечено %d записей для скоринга.", len(df_mart))
     return df_mart
+
+
+def transform_with_artifacts(df: pd.DataFrame, bundle: dict[str, Any]) -> np.ndarray:
+    """Применение сохраненных статистик предобработки (ГС-01: NaN, <0, IQR, Scaler, OHE)."""
+    work = df.copy()
+    non_neg_cols: list[str] = bundle["non_negative_cols"]
+    kept_num_cols: list[str] = bundle["kept_num_cols"]
+    cat_cols: list[str] = bundle["cat_cols"]
+    medians: dict[str, float] = bundle["medians"]
+    iqr_bounds: dict[str, tuple[float, float]] = bundle["iqr_bounds"]
+
+    neg_fixed = 0
+    for col in non_neg_cols:
+        if col in work.columns:
+            s = pd.to_numeric(work[col], errors="coerce")
+            neg_mask = s < 0
+            neg_fixed += int(neg_mask.sum())
+            work[col] = s.mask(neg_mask, 0.0)
+
+    nan_fixed = 0
+    for col, med_val in medians.items():
+        if col in work.columns:
+            s = pd.to_numeric(work[col], errors="coerce")
+            nan_fixed += int(s.isna().sum())
+            work[col] = s.fillna(med_val)
+
+    for col, (low_b, high_b) in iqr_bounds.items():
+        if col in work.columns:
+            work[col] = np.clip(work[col].to_numpy(dtype=np.float64), low_b, high_b)
+
+    for col in cat_cols:
+        work[col] = work[col].fillna("UNKNOWN").astype(str)
+
+    x_num = bundle["scaler"].transform(work[kept_num_cols])
+    x_cat = bundle["ohe"].transform(work[cat_cols])
+    x_mat = np.hstack([x_num, x_cat]).astype(np.float32)
+
+    if np.isnan(x_mat).any() or np.isinf(x_mat).any():
+        raise DataContractError("ПС-2: обнаружены NaN или Inf после предобработки.")
+
+    logger.info(
+        "ПС-2 (Предобработка): исправлено отрицательных=%d, импутировано пропусков=%d.",
+        neg_fixed,
+        nan_fixed,
+    )
+    return x_mat
