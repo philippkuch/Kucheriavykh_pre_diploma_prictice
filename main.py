@@ -391,3 +391,49 @@ def compute_top_risk_factors(
         top_idx = np.argsort(-row_vals)[:3]
         top_factors_all.append([group_names[i] for i in top_idx])
     return top_factors_all
+
+
+def validate_and_write_json(records: list[dict[str, Any]], output_path: Path) -> None:
+    """Строгая проверка схемы выходного JSON и атомарная запись через временный файл (ФТ-09)."""
+    expected_keys = {"client_id", "churn_probability", "risk_segment", "top_risk_factors"}
+    for idx, rec in enumerate(records):
+        if set(rec.keys()) != expected_keys:
+            raise DataContractError(f"ФТ-09: неверный набор ключей в записи #{idx}")
+        if not isinstance(rec["client_id"], str) or len(rec["client_id"].strip()) == 0:
+            raise DataContractError(f"ФТ-09: невалидный client_id в записи #{idx}")
+        prob = rec["churn_probability"]
+        if (
+            not isinstance(prob, (int, float))
+            or isinstance(prob, bool)
+            or math.isnan(prob)
+            or math.isinf(prob)
+            or not (0.0 <= float(prob) <= 1.0)
+        ):
+            raise DataContractError(f"ФТ-09: невалидный churn_probability в записи #{idx}")
+        seg = rec["risk_segment"]
+        if not isinstance(seg, str) or not seg.startswith("segment_"):
+            raise DataContractError(f"ФТ-09: невалидный risk_segment в записи #{idx}")
+        factors = rec["top_risk_factors"]
+        if (
+            not isinstance(factors, list)
+            or len(factors) != 3
+            or not all(isinstance(f, str) and len(f) > 0 for f in factors)
+        ):
+            raise DataContractError(f"ФТ-09: невалидный top_risk_factors в записи #{idx}")
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(
+        prefix=".tmp_churn_", suffix=".json", dir=str(output_path.parent)
+    )
+    tmp_path = Path(tmp_name)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f_out:
+            json.dump(records, f_out, ensure_ascii=False, indent=2)
+        # Повторное чтение для гарантии 100% синтаксической валидности перед заменой
+        with tmp_path.open("r", encoding="utf-8") as f_chk:
+            json.load(f_chk)
+        os.replace(tmp_path, output_path)
+    except Exception:
+        if tmp_path.exists():
+            tmp_path.unlink(missing_ok=True)
+        raise
