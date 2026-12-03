@@ -351,3 +351,43 @@ def transform_with_artifacts(df: pd.DataFrame, bundle: dict[str, Any]) -> np.nda
         nan_fixed,
     )
     return x_mat
+
+
+def compute_top_risk_factors(
+    model: nn.Module,
+    x_risk: np.ndarray,
+    background: np.ndarray,
+    feature_groups: dict[str, list[int]],
+    device: torch.device,
+) -> list[list[str]]:
+    """Расчет SHAP строго для клиентов группы риска и выбор топ-3 факторов оттока (ФТ-08)."""
+    bg_tensor = torch.tensor(background, dtype=torch.float32, device=device)
+    risk_tensor = torch.tensor(x_risk, dtype=torch.float32, device=device)
+
+    try:
+        explainer = shap.DeepExplainer(model, bg_tensor)
+        raw_shap = explainer.shap_values(risk_tensor, check_additivity=False)
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("Переключение на SHAP GradientExplainer (%s)", exc)
+        explainer = shap.GradientExplainer(model, bg_tensor)
+        raw_shap = explainer.shap_values(risk_tensor)
+
+    if isinstance(raw_shap, list):
+        shap_arr = np.asarray(raw_shap[0], dtype=np.float64)
+    else:
+        shap_arr = np.asarray(raw_shap, dtype=np.float64)
+    if shap_arr.ndim == 3 and shap_arr.shape[-1] == 1:
+        shap_arr = shap_arr[..., 0]
+
+    group_names = list(feature_groups.keys())
+    agg_shap = np.zeros((x_risk.shape[0], len(group_names)), dtype=np.float64)
+    for j, g_name in enumerate(group_names):
+        idxs = feature_groups[g_name]
+        agg_shap[:, j] = shap_arr[:, idxs].sum(axis=1)
+
+    top_factors_all: list[list[str]] = []
+    for row_vals in agg_shap:
+        # Сортировка строго по убыванию алгебраического (положительного) вклада в класс 1
+        top_idx = np.argsort(-row_vals)[:3]
+        top_factors_all.append([group_names[i] for i in top_idx])
+    return top_factors_all
