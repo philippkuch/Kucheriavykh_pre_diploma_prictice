@@ -533,3 +533,71 @@ def run_scoring_pipeline(
     validate_and_write_json(records, output_json_path)
     logger.info("ПС-5 (Экспорт): записано %d записей в %s", len(records), output_json_path)
     return records
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Пакетный инференс программного модуля ИАС ПОК (PyTorch MLP + SHAP)."
+    )
+    parser.add_argument(
+        "--data-dir",
+        type=Path,
+        default=Path("data"),
+        help="Каталог с входными Parquet-витринами (по умолчанию ./data)",
+    )
+    parser.add_argument(
+        "--model-path",
+        type=Path,
+        default=Path("model_mlp_optimized.pt"),
+        help="Путь к чекпоинту модели PyTorch (model_mlp_optimized.pt или model_mlp_baseline.pt)",
+    )
+    parser.add_argument(
+        "--artifacts-path",
+        type=Path,
+        default=Path("artifacts/preprocessors.joblib"),
+        help="Путь к сериализованным трансформерам предобработки и сегментации",
+    )
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=Path("output/churn_risk_predictions.json"),
+        help="Целевой путь выходного JSON-файла для импорта в CRM",
+    )
+    parser.add_argument(
+        "--threshold",
+        type=float,
+        default=None,
+        help="Переопределение порога отсечения риска оттока [0.0..1.0]",
+    )
+    parser.add_argument(
+        "--memory-limit",
+        type=str,
+        default="6GB",
+        help="Лимит оперативной памяти для движка DuckDB (например, 6GB)",
+    )
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+    try:
+        ensure_dataset_available(args.data_dir)
+        run_scoring_pipeline(
+            data_dir=args.data_dir,
+            model_path=args.model_path,
+            artifacts_path=args.artifacts_path,
+            output_json_path=args.output,
+            threshold_override=args.threshold,
+            memory_limit=args.memory_limit,
+        )
+        return 0
+    except DataContractError as exc:
+        logger.error("Контролируемая остановка пайплайна: %s", exc)
+        return 2
+    except Exception as exc:  # noqa: BLE001
+        logger.exception("Непредвиденная ошибка выполнения: %s", exc)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
