@@ -437,3 +437,99 @@ def validate_and_write_json(records: list[dict[str, Any]], output_path: Path) ->
         if tmp_path.exists():
             tmp_path.unlink(missing_ok=True)
         raise
+
+
+def run_scoring_pipeline(
+    data_dir: Path,
+    model_path: Path,
+    artifacts_path: Path,
+    output_json_path: Path,
+    threshold_override: float | None = None,
+    memory_limit: str = "6GB",
+) -> list[dict[str, Any]]:
+    """Сквозной конвейер пакетного инференса ИАС ПОК (ПС-1 -> ПС-5)."""
+    # 1. Проверка целостности артефактов модели (ГС-07) до любых операций с выходным JSON
+    if not model_path.is_file():
+        raise DataContractError(f"ГС-07: отсутствует файл весов модели {model_path}")
+    if not artifacts_path.is_file():
+        raise DataContractError(f"ГС-07: отсутствует файл трансформеров {artifacts_path}")
+
+    try:
+        bundle: dict[str, Any] = joblib.load(artifacts_path)
+        device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        model, model_default_thr, model_code = load_model_checkpoint(
+            model_path=model_path, fallback_bundle=bundle, device=device
+        )
+    except Exception as exc:  # noqa: BLE001
+        raise DataContractError(f"ГС-07: повреждение артефактов модели: {exc}") from exc
+
+    # 2. Валидация схемы и извлечение признаков в DuckDB (ПС-1)
+    parquet_paths = validate_parquet_sources(data_dir)
+    df_mart = extract_feature_mart(parquet_paths, memory_limit=memory_limit)
+    if df_mart.empty:
+        logger.info("ГС-04: после фильтрации холодного старта выборка пуста -> экспорт []")
+        validate_and_write_json([], output_json_path)
+        return []
+
+    # 3. Предобработка и поведенческая сегментация PCA + K-Means (ПС-2, ПС-3)
+    client_ids = df_mart["client_id"].astype(str).to_numpy()
+    x_mat = transform_with_artifacts(df_mart, bundle)
+    x_pca = bundle["pca"].transform(x_mat)
+    clusters = bundle["kmeans"].predict(x_pca)
+    segments = np.array([f"segment_{int(c)}" for c in clusters], dtype=object)
+
+    # 4. Пакетный скоринг нейронной сетью PyTorch и фильтрация по порогу (ПС-4)
+    with torch.no_grad():
+        probs = (
+            model(torch.tensor(x_mat, dtype=torch.float32, device=device))
+            .cpu()
+            .numpy()
+            .reshape(-1)
+        )
+
+    threshold = (
+        float(threshold_override)
+        if threshold_override is not None
+        else model_default_thr
+    )
+    risk_mask = probs >= threshold
+    risk_indices = np.where(risk_mask)[0]
+
+    # Сортировка клиентов группы риска по убыванию вероятности оттока
+    risk_indices = risk_indices[np.argsort(-probs[risk_indices])]
+    logger.info(
+        "ПС-4 (Скоринг [%s]): порог=%.4f, выявлено клиентов группы риска: %d из %d.",
+        model_code,
+        threshold,
+        len(risk_indices),
+        len(probs),
+    )
+
+    # 5. Обработка пустой выборки риска (ГС-04) или расчет SHAP (ПС-5)
+    if len(risk_indices) == 0:
+        logger.info("ГС-04: ни один клиент не превысил порог -> пропуск SHAP и запись [].")
+        validate_and_write_json([], output_json_path)
+        return []
+
+    top_factors = compute_top_risk_factors(
+        model=model,
+        x_risk=x_mat[risk_indices],
+        background=bundle["background_data"],
+        feature_groups=bundle["feature_groups"],
+        device=device,
+    )
+
+    records: list[dict[str, Any]] = []
+    for pos, idx in enumerate(risk_indices):
+        records.append(
+            {
+                "client_id": str(client_ids[idx]),
+                "churn_probability": round(float(probs[idx]), 4),
+                "risk_segment": str(segments[idx]),
+                "top_risk_factors": top_factors[pos],
+            }
+        )
+
+    validate_and_write_json(records, output_json_path)
+    logger.info("ПС-5 (Экспорт): записано %d записей в %s", len(records), output_json_path)
+    return records
