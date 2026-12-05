@@ -30,3 +30,47 @@
 
 ---
 
+## 3. Установка и развертывание в чистом окружении
+
+Требуется **Python 3.10+**. Все зависимости фиксированы в `requirements.txt` и не требуют платных ключей или аккаунтов.
+
+```bash
+# 1. Клонирование репозитория
+git clone https://github.com/philippkuch/Kucheriavykh_pre_diploma_prictice.git
+cd Kucheriavykh_pre_diploma_prictice
+
+# 2. Создание и активация чистого виртуального окружения
+python -m venv .venv
+# Windows (PowerShell):
+.\.venv\Scripts\Activate.ps1
+# Linux / macOS:
+source .venv/bin/activate
+
+# 3. Установка зависимостей с фиксированными версиями
+pip install -r requirements.txt
+```
+
+---
+
+## 4. Основные команды и сценарии использования
+
+### Сценарий 1. Полное воспроизведение исследования, обучения и приемочных тестов (Jupyter Notebook)
+Откройте и выполните все ячейки `ias_pok_prototype.ipynb` (`Restart & Run All`) в Jupyter Lab / VS Code / Google Colab:
+```bash
+jupyter notebook ias_pok_prototype.ipynb
+```
+
+### Сценарий 2. Автономный пакетный скоринг через `main.py` (поддержка обеих сохраненных моделей)
+```bash
+# Штатный запуск целевой оптимизированной модели (по умолчанию model_mlp_optimized.pt)
+python main.py
+
+# Запуск базовой конфигурации нейросети для сравнительной проверки
+python main.py --model-path model_mlp_baseline.pt --output output/baseline_predictions.json
+
+# Запуск с пользовательским путем выгрузки, лимитом RAM DuckDB и порогом риска
+python main.py --data-dir data --model-path model_mlp_optimized.pt --output output/churn_risk_predictions.json --memory-limit 6GB
+
+# Проверка граничного сценария пустой группы риска (ГС-04 -> формирует [])
+python main.py --threshold 1.0 --output output/empty_check.json
+```
