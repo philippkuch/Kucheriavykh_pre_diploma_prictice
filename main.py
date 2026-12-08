@@ -30,8 +30,8 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-# Предотвращение системного предупреждения loky/wmic в Windows 11 при вызове KMeans
-os.environ.setdefault("LOKY_MAX_CPU_COUNT", str(os.cpu_count() or 4))
+# Предотвращение системного предупреждения loky/wmic в Windows 11 (в loky проверка строго < os.cpu_count())
+os.environ["LOKY_MAX_CPU_COUNT"] = str(max((os.cpu_count() or 4) // 2, 1))
 
 import duckdb
 import joblib
